@@ -2,6 +2,8 @@
 
 ![Screenshot](Screenshot.png)
 
+## [English](https://github.com/dorisoy/lv_port_pc_visual_studio/blob/dev/README.md) | [中文](https://github.com/dorisoy/lv_port_pc_visual_studio/blob/dev/README_ZH.md) 
+
 ## Introduction
 
 This is a pre-configured Visual Studio project to try LVGL on a Windows PC. The
